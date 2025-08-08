@@ -1,0 +1,5 @@
+spark-submit \
+  --class StudentFilterApp \
+  --conf spark.hadoop.fs.s3a.aws.credentials.provider=org.apache.hadoop.fs.s3a.AnonymousAWSCredentialsProvider \
+  build/libs/spark-s3-csv-filter-gradle-all.jar \
+  demo-test-poc-scala/input/students.csv demo-test-poc-scala/output
