@@ -1,0 +1,16 @@
+version: v1
+tasks:
+  - ref: gradle-build
+    name: gradle-build
+    params:
+      - name: jdk-version
+        value: '11'
+      - name: tasks
+        value: ['clean', 'build', 'jar']   # adjust tasks if needed
+      - name: publish-artifact
+        value: "true"
+
+  - ref: public-cloud-infrastructure-publish
+    name: push-to-s3
+    runAfter:
+      - gradle-build
