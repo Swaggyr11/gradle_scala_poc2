@@ -1,0 +1,6 @@
+Step1: through curl command generate the access key ,secrete and security token
+Step2: open gitbash
+Step3: Navigate inside the folder that has aws.exe through gitbash
+Step4: run aws.exe configure to add access key ,secrete
+Step5: navigate to .aws folder and modify the credential add the security token under the name of session token
+Step6: check if aws configured aws.exe s3 ls
